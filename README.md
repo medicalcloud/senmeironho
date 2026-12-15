@@ -1,8 +1,8 @@
 # 黄帝素問宣明論方 原文・現代語訳
 
-金の劉完素（守真、河間）の『黄帝素問宣明論方』十五巻の原文を、論・証・方ごとの小さな単位に分け、資料間の異同（校異）・校訂・注釈、日本語訳を付けて、人にも機械にも読みやすい形にしたもの。
+金の劉完素（守真、河間）の『黄帝素問宣明論方』十五巻の原文を、論・証・方ごとの小さな単位に分け、資料間の異同（校異）・校訂・注釈、日本語訳、英訳を付けて、人にも機械にも読みやすい形にしたもの。
 
-全445単位について、句読点つきの原文、校異・校訂・注釈、日本語訳（原文の訳）がそろっている。英訳と解説はない。
+全445単位について、句読点つきの原文、校異・校訂・注釈、日本語訳（原文の訳）、英訳（日本語訳と同じ内容の英語版）がそろっている。解説はない。
 
 ## 構成
 
@@ -12,6 +12,7 @@ NN/             篇（00 序・提要、01〜15 巻一〜巻十五）
   index.md      単位の一覧
   NNN.md        原文（句読点つき）＋校異・校訂・注釈
   NNN.ja.md     日本語訳：原文の訳
+  NNN.en.md     英訳：同じ内容の英語版
 ```
 
 - 篇は巻ごとに 01〜15 とした。篇の名は「巻N 門の名」（門が二つ以上ある巻は「・」でつなぐ）。00 は底本の序（「重刻劉守真先生宣明論方序」）と、四庫全書本の提要（底本にない）。
@@ -32,7 +33,7 @@ NN/             篇（00 序・提要、01〜15 巻一〜巻十五）
 | title | 単位の題 |
 | punctuated | 原文に句読点があるか |
 
-訳のファイル（`.ja.md`）の頭には `unit` `chapter` `lang` `source`（対応する原文のファイル）`name` を付けている。
+訳のファイル（`.ja.md` `.en.md`）の頭には `unit` `chapter` `lang` `source`（対応する原文のファイル）`name` を付けている。
 
 ### 訳の書き方
 
@@ -42,6 +43,7 @@ NN/             篇（00 序・提要、01〜15 巻一〜巻十五）
 - 【校訂】は訳の該当箇所に〔 〕で示した。校訂していない底本の字を、ほかの書の字や通用の字で訳したところは、〔原文は「X」〕と注記した。
 - 訳語と表記は、傷寒論・金匱要略などと同じ方針である。
 - 訳は、原文から訳し直した独立の訳と突き合わせる再検討を2回行い、見つかった誤り（一回目34件、二回目12件）を直した。
+- 英訳は日本語訳と同じ単位・同じ段落で、原文から訳し、日本語訳で意味を確かめた。術語・方剤・生薬の英語は、原則としてこのプロジェクトの用語集に合わせた（方剤・生薬は各単位の初出に「ピンイン（読み; 英名）」）。原文にない字を補った所は [ ] に入れた。英訳は2回のチェック（型の一斉点検、独立の訳・他の古典の英訳との照合）を経ている。
 
 ## 底本と、本文の補い・訂正
 
@@ -73,11 +75,11 @@ NN/             篇（00 序・提要、01〜15 巻一〜巻十五）
 ## 権利とライセンス
 
 - **古典の文**（劉完素『黄帝素問宣明論方』の本文）：パブリックドメイン。電子テキストは中醫笈成・漢籍リポジトリによる。
-- **このプロジェクトで新しく書いたもの**（校異・校訂・注釈の説明、提要の句読点、日本語訳、YAML の情報など）：LLM（Claude）を使って作成したもので、CC BY-SA 4.0 で提供する。詳しくは `LICENSE`。
+- **このプロジェクトで新しく書いたもの**（校異・校訂・注釈の説明、提要の句読点、日本語訳、英訳、YAML の情報など）：LLM（Claude）を使って作成したもので、CC BY-SA 4.0 で提供する。詳しくは `LICENSE`。
 - 訳は LLM によるもので、誤りがありうる。臨床に用いる判断の根拠にはしないこと。
 
 ---
 
 ## English summary
 
-Structured edition of the *Huangdi suwen xuanming lunfang* (*Formulas and Discourses Elucidating the Basic Questions*) by Liu Wansu (Hejian), based on the Zhongyi jicheng transcription (Ming *Gujin yitong zhengmai quanshu* edition), divided into 445 units (discourses, syndromes and formulas), with textual notes collated against the Siku quanshu edition and Japanese translations. No English translation is included. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The translations were produced with an LLM and may contain errors; they are not medical advice.
+Structured edition of the *Huangdi suwen xuanming lunfang* (*Formulas and Discourses Elucidating the Basic Questions*) by Liu Wansu (Hejian), based on the Zhongyi jicheng transcription (Ming *Gujin yitong zhengmai quanshu* edition), divided into 445 units (discourses, syndromes and formulas), with textual notes collated against the Siku quanshu edition and Japanese and English translations. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The translations were produced with an LLM and may contain errors; they are not medical advice.
